@@ -5,17 +5,17 @@
 </div>
 
 ```javascript
-const desenvolvedor = {
-    nome: "Eduardo Souza",
-    localização: "Florianópolis, Santa Catarina, Brazil",
-    código: ["JavaScript", "TypeScript", "Lua"],
-    tecnologias: {
+const developer = {
+    name: "Eduardo Souza",
+    locate: "Florianópolis, Santa Catarina, Brazil",
+    code: ["JavaScript", "TypeScript", "Lua"],
+    technologies: {
         frontend: ["React", "Next.js", "Tailwind"],
         backend: ["Node.js", "Express"],
-        databases: ["MongoDB", "PostgreSQL"],
-        ferramentas: ["Git", "Docker", "VS Code"]
+        database: ["MongoDB", "PostgreSQL"],
+        tools: ["Git", "Docker", "VS Code"]
     },
-    focoAtual: "Desenvolver projetos com segurança e escalabilidade",
-    contato: "https://mintynetwork.com.br"
+    target: "Desenvolver projetos com segurança e escalabilidade",
+    contact: "https://mintynetwork.com.br"
 };
 ```
